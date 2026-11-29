@@ -1,0 +1,16 @@
+Third-party software and assets used on this site
+==================================================
+
+Aerial (site template)
+  (c) HTML5 UP / @ajlkn - https://html5up.net
+  License: Creative Commons Attribution 3.0 Unported (see LICENSE.txt)
+
+Font Awesome Free 5.15.4
+  (c) Fonticons, Inc. - https://fontawesome.com
+  License: Icons CC BY 4.0, Fonts SIL OFL 1.1, Code MIT
+  https://fontawesome.com/license/free
+
+Source Sans Pro
+  (c) 2010-2024 Adobe, with Reserved Font Name 'Source'
+  License: SIL Open Font License 1.1 (see assets/fonts/OFL.txt)
+  Self-hosted; no requests are made to Google Fonts.
